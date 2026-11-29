@@ -1,4 +1,4 @@
-package Arrays.Leetcode;
+package Leetcode;
 import java.util.Scanner;
 public class TwoSum167 {
     public static void main(String[] args){

@@ -1,4 +1,4 @@
-package Arrays.Leetcode;
+package Leetcode;
 
 public class RemoveDuplicatesfromSortedArray {
 }

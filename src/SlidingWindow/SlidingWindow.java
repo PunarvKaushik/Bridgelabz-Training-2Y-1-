@@ -1,4 +1,4 @@
-package Arrays.SlidingWindow;
+package SlidingWindow;
 
 import java.util.Scanner;
 
