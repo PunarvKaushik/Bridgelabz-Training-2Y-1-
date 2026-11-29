@@ -1,4 +1,4 @@
-package Arrays.LogicBuilding;
+package LogicBuilding;
 import java.util.Scanner;
 
 public class CountDigits {

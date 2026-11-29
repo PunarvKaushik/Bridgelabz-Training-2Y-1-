@@ -1,4 +1,4 @@
-package Arrays.Leetcode;
+package Leetcode;
 
 public class RotateArray189 {
         public void rotate(int[] nums, int k) {
