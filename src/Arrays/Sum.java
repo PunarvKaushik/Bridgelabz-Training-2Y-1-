@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class Sum {
     public static int sumNumbers(int n){

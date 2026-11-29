@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class MaximumElement {
     public static int maxElement(int[] a,int index){

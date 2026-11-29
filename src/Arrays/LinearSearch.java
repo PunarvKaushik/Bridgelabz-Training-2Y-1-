@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class LinearSearch {
     public static int linearSeach(int[] a,int index,int target){

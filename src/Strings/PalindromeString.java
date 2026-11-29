@@ -1,4 +1,4 @@
-package Recursion.Strings;
+package Strings;
 
 public class PalindromeString {
     public static boolean palindromeString(String str,int start,int end){

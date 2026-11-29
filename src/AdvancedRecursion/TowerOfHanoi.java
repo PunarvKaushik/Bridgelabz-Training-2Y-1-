@@ -1,4 +1,4 @@
-package Recursion.AdvancedRecursion;
+package AdvancedRecursion;
 
 public class TowerOfHanoi {
     public static void toh(int n,char source,char helper,char destination){

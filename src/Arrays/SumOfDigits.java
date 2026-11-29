@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class SumOfDigits {
     public static int sum(int n){

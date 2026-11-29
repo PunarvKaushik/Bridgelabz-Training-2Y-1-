@@ -1,15 +1,15 @@
-package Recursion.Strings;
+package Arrays;
 
-public class ReverseArray {
-    public static void rev(int[] a,int index){
+public class PrintArray {
+    public static void print(int[] a,int index){
         if(index==a.length){
             return;
         }
-        rev(a,index+1);
         System.out.print(a[index]+" ");
+        print(a,index+1);
     }
     public static void main(String[] args){
         int[] a={1,2,3,4,5,6,7,8,9,10};
-        rev(a,0);
+        print(a,0);
     }
 }

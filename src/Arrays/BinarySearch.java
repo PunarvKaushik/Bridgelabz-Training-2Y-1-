@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class BinarySearch {
     public static int binarySearch(int[] a,int start,int end,int target){

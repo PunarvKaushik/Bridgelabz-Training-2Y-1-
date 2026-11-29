@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class PrintNumbers {
     public static void printInc(int n){

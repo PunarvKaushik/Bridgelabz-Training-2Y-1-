@@ -1,4 +1,4 @@
-package Recursion.AdvancedRecursion;
+package AdvancedRecursion;
 
 import java.util.ArrayList;
 import java.util.Collections;

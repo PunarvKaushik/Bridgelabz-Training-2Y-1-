@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class Factorial {
     public static int fact(int n) {

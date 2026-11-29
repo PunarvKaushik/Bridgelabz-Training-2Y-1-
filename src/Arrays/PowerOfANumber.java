@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class PowerOfANumber {
     public static int pow(int p,int q){

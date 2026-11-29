@@ -1,4 +1,4 @@
-package Recursion.Arrays;
+package Arrays;
 
 public class Fibonacci {
     public static int fibonacciSeries(int n) {
