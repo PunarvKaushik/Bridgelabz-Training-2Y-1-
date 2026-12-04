@@ -1,0 +1,28 @@
+package Leetcode;
+
+public class GoalParserInterpretation {
+    public String interpret(String command) {
+        StringBuilder s=new StringBuilder();
+        for(int i=0;i<command.length();i++){
+            if(command.charAt(i)=='G'){
+                s.append('G');
+            }
+            else if(command.charAt(i)=='('){
+                if(command.charAt(i+1)==')'){
+                    s.append('o');
+                    i++;
+                }
+                else{
+                    s.append("al");
+                    i+=3;
+                }
+            }
+        }
+        return s.toString();
+    }
+    public static void main(String[] args){
+        GoalParserInterpretation obj=new GoalParserInterpretation();
+        String command = "G()(al)";
+        System.out.println(obj.interpret(command));
+    }
+}
